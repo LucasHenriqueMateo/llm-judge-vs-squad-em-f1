@@ -1,0 +1,15 @@
+{
+  "id": "lucashmateo/llm-as-judge-vs-squad-em-f1",
+  "title": "LLM as Judge vs SQuAD EM F1",
+  "code_file": "notebook.ipynb",
+  "language": "python",
+  "kernel_type": "notebook",
+  "is_private": false,
+  "enable_gpu": true,
+  "enable_tpu": false,
+  "enable_internet": false,
+  "dataset_sources": ["stanfordu/stanford-question-answering-dataset"],
+  "competition_sources": [],
+  "kernel_sources": [],
+  "model_sources": ["google/gemma-2/transformers/gemma-2-2b-it/2"]
+}

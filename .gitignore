@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+.env
+*.zip
+/data/
+/local_data/
+.kaggle/
+.ipynb_checkpoints/
+/kaggle_output_v*/
+push_debug.log
